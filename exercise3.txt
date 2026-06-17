@@ -1,0 +1,43 @@
+STEP 1.
+{
+  "id": 5,
+  "name": "Roguelike"
+}
+
+STEP 2.
+{
+  "id": 12,
+  "title": "Hades",
+  "releaseYear": 2020,
+  "rating": 9.3,
+  "genre": {
+    "id": 5,
+    "name": "Roguelike"
+  }
+
+}
+
+STEP 3.
+[
+{
+    "id": 12,
+    "title": "Hades",
+    "releaseYear": 2020,
+    "rating": 9.3,
+    "genre": { "id": 5, "name": "Roguelike" }
+  },
+  {
+    "id": 15,
+    "title": "Dead Cells",
+    "releaseYear": 2018,
+    "rating": 8.5,
+    "genre": { "id": 5, "name": "Roguelike" }
+  }
+]
+
+STEP 4.
+{ 'title': 'Celeste' } -  single quotes are invalid for both keys and string values - correct way { "title": "Celeste" }.
+{ "id": 3, "rating": 9.1, } - There is a trailing comma after the last value - correct way { "id": 3, "rating": 9.1 }.
+{ title: "Hades", "releaseYear": 2020 } - The key title is missing quotes - correct way { "title": "Hades", "releaseYear": 2020 }
+{ "rating": "9.3" } - The field is a double so the value shouldn't have quotes around it - correct way { "rating": 9.3 }
+
